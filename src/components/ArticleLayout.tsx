@@ -59,7 +59,7 @@ export default function ArticleLayout({
               <div className="kicker">Investor Awareness</div>
               <h3>Need more investors to understand the story?</h3>
               <p>
-                Vizio Marketing helps public and growth companies sharpen their
+                Ethereal Media Corporation helps public and growth companies sharpen their
                 message, build visibility, and create investor engagement.
               </p>
               <Link className="btn primary" href="/contact">

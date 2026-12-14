@@ -7,21 +7,21 @@ import { JsonLdScript } from "@/components/JsonLdScript";
 import { getFaqJsonLd } from "@/lib/structuredData";
 
 export const metadata: Metadata = {
-  title: "About Vizio Marketing Canada",
+  title: "About Ethereal Media Corporation Canada",
   description:
-    "Who is Vizio Marketing? A Canada-based investor awareness and capital markets marketing firm helping OTCQB, OTCQX, Nasdaq, and growth-stage public companies get discovered by investors.",
+    "Who is Ethereal Media Corporation? A Canada-based investor awareness and capital markets marketing firm helping OTCQB, OTCQX, Nasdaq, and growth-stage public companies get discovered by investors.",
   openGraph: {
-    title: "About Vizio Marketing Canada",
+    title: "About Ethereal Media Corporation Canada",
     description:
-      "Who is Vizio Marketing? A Canada-based investor awareness and capital markets marketing firm helping OTCQB, OTCQX, Nasdaq, and growth-stage public companies get discovered by investors.",
-    url: "https://viziomarketing.com/about",
+      "Who is Ethereal Media Corporation? A Canada-based investor awareness and capital markets marketing firm helping OTCQB, OTCQX, Nasdaq, and growth-stage public companies get discovered by investors.",
+    url: "https://etherealmediacorp.com/about",
     images: ["/assets/advisory-meeting.webp"],
   },
   twitter: {
     card: "summary_large_image",
-    title: "About Vizio Marketing Canada",
+    title: "About Ethereal Media Corporation Canada",
     description:
-      "Who is Vizio Marketing? A Canada-based investor awareness and capital markets marketing firm helping OTCQB, OTCQX, Nasdaq, and growth-stage public companies get discovered by investors.",
+      "Who is Ethereal Media Corporation? A Canada-based investor awareness and capital markets marketing firm helping OTCQB, OTCQX, Nasdaq, and growth-stage public companies get discovered by investors.",
     images: ["/assets/advisory-meeting.webp"],
   },
 };
@@ -34,12 +34,12 @@ export default function AboutPage() {
       <JsonLdScript data={getFaqJsonLd([...faqPreview])} />
       <header className="page-hero">
         <div className="wrap">
-          <div className="eyebrow reveal">About Vizio Marketing</div>
+          <div className="eyebrow reveal">About Ethereal Media Corporation</div>
           <h1 className="reveal delay-1">
-            Who is Vizio Marketing?
+            Who is Ethereal Media Corporation?
           </h1>
           <p className="reveal delay-2">
-            Vizio Marketing is a Canada-based investor awareness and capital
+            Ethereal Media Corporation is a Canada-based investor awareness and capital
             markets marketing firm. {COMPANY.foundedLabel}, we help public and
             growth-stage companies communicate clearly, reach investors, and
             improve market visibility across Canada and the United States.
@@ -65,14 +65,14 @@ export default function AboutPage() {
       <section>
         <div className="wrap two-grid">
           <article className="card">
-            <h2>What Vizio Marketing does</h2>
+            <h2>What Ethereal Media Corporation does</h2>
             <p>
               Most public companies face the same challenge: the market does
               not fully understand their story. Even strong companies can remain
               overlooked if investors never discover them.
             </p>
             <p>
-              Vizio Marketing helps OTCQB, OTCQX, Nasdaq, and growth-stage public
+              Ethereal Media Corporation helps OTCQB, OTCQX, Nasdaq, and growth-stage public
               companies increase investor awareness through investor relations
               strategy, corporate storytelling, digital campaigns, AI-powered
               investor acquisition, and capital markets advisory support.
@@ -180,7 +180,7 @@ export default function AboutPage() {
             <p>
               Campaign content is based on approved public information. Clients
               approve material before publication. Compensated promotions are
-              disclosed. Vizio Marketing does not guarantee share-price
+              disclosed. Ethereal Media Corporation does not guarantee share-price
               appreciation, trading volume, financing success, liquidity, or
               investment results.
             </p>
@@ -193,7 +193,7 @@ export default function AboutPage() {
           <div className="section-head">
             <div>
               <div className="kicker">FAQ</div>
-              <h2>Common questions about Vizio Marketing</h2>
+              <h2>Common questions about Ethereal Media Corporation</h2>
             </div>
             <p className="lead">
               Plain-language answers for companies researching investor
@@ -213,7 +213,7 @@ export default function AboutPage() {
               View full FAQ →
             </Link>{" "}
             <Link className="btn primary" href="/contact">
-              Contact Vizio Marketing →
+              Contact Ethereal Media Corporation →
             </Link>
           </p>
         </div>
@@ -227,7 +227,7 @@ export default function AboutPage() {
               <h2>Principles for credible investor awareness.</h2>
             </div>
             <p className="lead">
-              Vizio Marketing combines capital markets expertise, investor
+              Ethereal Media Corporation combines capital markets expertise, investor
               relations, digital marketing, AI-powered intelligence, and global
               investor reach in one focused advisory model.
             </p>

@@ -23,7 +23,7 @@ export function InvestorEmailMarketingContent() {
         <li>Campaign-generated leads from ads and landing pages (with opt-in)</li>
       </ul>
       <p>
-        Vizio Marketing helps teams clarify data ownership and appropriate use
+        Ethereal Media Corporation helps teams clarify data ownership and appropriate use
         before any send. Canadian anti-spam law (CASL) and U.S. CAN-SPAM
         expectations apply to cross-border programs.
       </p>
@@ -43,17 +43,17 @@ export function InvestorEmailMarketingContent() {
         <a href="/use-cases/permission-based-investor-email">
           permission-based investor email use cases
         </a>{" "}
-        Vizio Marketing documents for public companies.
+        Ethereal Media Corporation documents for public companies.
       </p>
       <h2>What email cannot promise</h2>
       <p>
         Email marketing can improve reach and engagement metrics. It cannot
-        guarantee financing, liquidity, or share-price outcomes. Vizio Marketing
+        guarantee financing, liquidity, or share-price outcomes. Ethereal Media Corporation
         does not provide investment advice or brokerage services.
       </p>
       <p>
         To plan an investor email program,{" "}
-        <a href="/contact">contact Vizio Marketing</a>.
+        <a href="/contact">contact Ethereal Media Corporation</a>.
       </p>
     </>
   );

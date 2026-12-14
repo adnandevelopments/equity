@@ -4,19 +4,19 @@ import SiteShell from "@/components/SiteShell";
 import { useCases } from "@/lib/useCases";
 
 export const metadata: Metadata = {
-  title: "Use Cases — Vizio Marketing",
+  title: "Use Cases — Ethereal Media Corporation",
   description:
-    "Illustrative investor awareness use cases for OTCQB, Nasdaq, and Canada–U.S. public companies. Scenarios, approaches, and services from Vizio Marketing.",
+    "Illustrative investor awareness use cases for OTCQB, Nasdaq, and Canada–U.S. public companies. Scenarios, approaches, and services from Ethereal Media Corporation.",
   openGraph: {
-    title: "Use Cases — Vizio Marketing",
+    title: "Use Cases — Ethereal Media Corporation",
     description:
       "Illustrative investor awareness use cases for OTCQB, Nasdaq, and cross-border public companies.",
-    url: "https://viziomarketing.com/use-cases/",
+    url: "https://etherealmediacorp.com/use-cases/",
     images: ["/assets/market-data.webp"],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Use Cases — Vizio Marketing",
+    title: "Use Cases — Ethereal Media Corporation",
     description:
       "Illustrative investor awareness use cases for OTCQB, Nasdaq, and cross-border public companies.",
     images: ["/assets/market-data.webp"],

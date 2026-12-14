@@ -25,7 +25,7 @@ export function OtcqbCanadaArticleContent() {
         disclosed.
       </p>
       <p>
-        Vizio Marketing, based in Laval, Quebec, works with OTC and Nasdaq
+        Ethereal Media Corporation, based in Laval, Quebec, works with OTC and Nasdaq
         companies on messaging, digital campaigns, and investor communication
         support designed for compliance-conscious teams.
       </p>
@@ -66,7 +66,7 @@ export function OtcqbCanadaArticleContent() {
       </ul>
       <h2>Compliance and disclosure</h2>
       <p>
-        Campaigns should rely on approved public information. Vizio Marketing
+        Campaigns should rely on approved public information. Ethereal Media Corporation
         does not provide investment advice, brokerage, or recommendations. No
         ethical program guarantees share price, volume, or financing results.
         Teams should coordinate with counsel and IR on all outward-facing
@@ -81,7 +81,7 @@ export function OtcqbCanadaArticleContent() {
       </p>
       <p>
         For a consultation on OTCQB investor awareness in Canada and cross-border
-        markets, contact Vizio Marketing through the{" "}
+        markets, contact Ethereal Media Corporation through the{" "}
         <a href="/contact">contact page</a>.
       </p>
     </>

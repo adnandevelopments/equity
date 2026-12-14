@@ -74,12 +74,12 @@ export default function Nav({ onNewsletterOpen }: NavProps) {
   return (
     <nav className="nav" ref={navRef}>
       <div className="wrap nav-inner">
-        <Link className="brand" href="/" aria-label="Vizio Marketing home">
-          <img src="/assets/vizio-marketing-logo.svg" alt="Vizio Marketing logo" />
+        <Link className="brand" href="/" aria-label="Ethereal Media Corporation home">
+          <img src="/assets/vizio-marketing-logo.svg" alt="Ethereal Media Corporation logo" />
           <span>
-            Vizio
+            Ethereal Media
             <br />
-            Marketing
+            Corporation
           </span>
         </Link>
         <button

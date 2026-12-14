@@ -14,7 +14,7 @@ export function PermissionBasedEmailContent() {
       </ul>
       <h2>Approach</h2>
       <p>
-        Vizio Marketing structures email around audience type, message
+        Ethereal Media Corporation structures email around audience type, message
         relevance, and compliance requirements — including anti-spam and
         privacy expectations in Canada and the United States.
       </p>
@@ -37,7 +37,7 @@ export function PermissionBasedEmailContent() {
       </p>
       <p>
         <em>
-          Illustrative use case only. Vizio Marketing does not guarantee
+          Illustrative use case only. Ethereal Media Corporation does not guarantee
           financing or trading outcomes.
         </em>
       </p>

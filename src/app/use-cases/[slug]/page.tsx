@@ -28,7 +28,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       type: "article",
       title: item.metaTitle,
       description: item.metaDescription,
-      url: `https://viziomarketing.com/use-cases/${item.slug}/`,
+      url: `https://etherealmediacorp.com/use-cases/${item.slug}/`,
       images: ["/assets/market-data.webp"],
     },
     twitter: {

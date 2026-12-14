@@ -16,9 +16,9 @@ const geist = Geist({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://viziomarketing.com"),
+  metadataBase: new URL("https://etherealmediacorp.com"),
   title:
-    "Vizio Marketing — Capital Markets Expertise & AI-Powered Investor Growth",
+    "Ethereal Media Corporation — Capital Markets Expertise & AI-Powered Investor Growth",
   description:
     "Capital markets expertise, AI-powered investor acquisition, investor awareness, and shareholder communications for OTCQB, OTCQX, Nasdaq, and growth-stage public companies.",
   icons: {
@@ -32,18 +32,18 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: "website",
-    siteName: "Vizio Marketing",
+    siteName: "Ethereal Media Corporation",
     title:
-      "Vizio Marketing — Capital Markets Expertise & AI-Powered Investor Growth",
+      "Ethereal Media Corporation — Capital Markets Expertise & AI-Powered Investor Growth",
     description:
       "Capital markets expertise, AI-powered investor acquisition, investor awareness, and shareholder communications for OTCQB, OTCQX, Nasdaq, and growth-stage public companies.",
-    url: "https://viziomarketing.com/",
+    url: "https://etherealmediacorp.com/",
     images: ["/assets/investor-meeting.webp"],
   },
   twitter: {
     card: "summary_large_image",
     title:
-      "Vizio Marketing — Capital Markets Expertise & AI-Powered Investor Growth",
+      "Ethereal Media Corporation — Capital Markets Expertise & AI-Powered Investor Growth",
     description:
       "Capital markets expertise, AI-powered investor acquisition, investor awareness, and shareholder communications for OTCQB, OTCQX, Nasdaq, and growth-stage public companies.",
     images: ["/assets/investor-meeting.webp"],

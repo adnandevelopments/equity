@@ -4,21 +4,21 @@ import SiteShell from "@/components/SiteShell";
 import { insightArticles } from "@/lib/insights";
 
 export const metadata: Metadata = {
-  title: "Insights & Articles — Vizio Marketing",
+  title: "Insights & Articles — Ethereal Media Corporation",
   description:
-    "SEO articles and insights on OTCQB and Nasdaq investor awareness, email marketing, social campaigns, and AI search for public companies. Vizio Marketing, Laval, Quebec.",
+    "SEO articles and insights on OTCQB and Nasdaq investor awareness, email marketing, social campaigns, and AI search for public companies. Ethereal Media Corporation, Laval, Quebec.",
   openGraph: {
-    title: "Insights — Vizio Marketing",
+    title: "Insights — Ethereal Media Corporation",
     description:
-      "Investor awareness, market visibility, and growth communication insights from Vizio Marketing.",
-    url: "https://viziomarketing.com/insights/",
+      "Investor awareness, market visibility, and growth communication insights from Ethereal Media Corporation.",
+    url: "https://etherealmediacorp.com/insights/",
     images: ["/assets/market-data.webp"],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Insights — Vizio Marketing",
+    title: "Insights — Ethereal Media Corporation",
     description:
-      "Investor awareness, market visibility, and growth communication insights from Vizio Marketing.",
+      "Investor awareness, market visibility, and growth communication insights from Ethereal Media Corporation.",
     images: ["/assets/market-data.webp"],
   },
 };
@@ -41,7 +41,7 @@ export default function InsightsPage() {
           <p className="reveal delay-2">
             SEO-friendly articles on OTCQB and Nasdaq visibility, digital
             campaigns, email, and AI search — plus practical IR storytelling
-            from Vizio Marketing.
+            from Ethereal Media Corporation.
           </p>
           <p className="reveal delay-3" style={{ marginTop: 16 }}>
             <Link href="/use-cases">View illustrative use cases →</Link>
