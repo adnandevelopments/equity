@@ -2,7 +2,7 @@ export const FAQ_ITEMS = [
   {
     question: "Who is Ethereal Media Corporation?",
     answer:
-      "Ethereal Media Corporation is a Canada-based investor awareness and capital markets marketing firm founded in 2018. Based in Laval, Quebec, the company helps public and growth-stage companies communicate their story, reach investors, and improve market visibility across Canada and the United States.",
+      "Ethereal Media Corporation is a Canada-based investor awareness and capital markets marketing firm founded in 2018. Based in Oakville, Ontario, the company helps public and growth-stage companies communicate their story, reach investors, and improve market visibility across Canada and the United States.",
   },
   {
     question: "What does Ethereal Media Corporation do for OTC and Nasdaq companies?",
@@ -12,7 +12,7 @@ export const FAQ_ITEMS = [
   {
     question: "Where is Ethereal Media Corporation located?",
     answer:
-      "Ethereal Media Corporation is located at 101-4762 Samson Boulevard, Laval, Quebec H7W 2H7, Canada. The firm supports companies and investor audiences across Canada and the United States.",
+      "Ethereal Media Corporation is located at 467 Speers road, Unit 4#800, Oakville, Ontario L6K 3S4, Canada. The firm supports companies and investor audiences across Canada and the United States.",
   },
   {
     question: "Who does Ethereal Media Corporation work with?",
@@ -27,6 +27,6 @@ export const FAQ_ITEMS = [
   {
     question: "How can I contact Ethereal Media Corporation?",
     answer:
-      "Contact Ethereal Media Corporation by email at info@etherealmediacorp.com or by phone at +1(514)900-0022. You can also use the consultation form on the Contact page.",
+      "Contact Ethereal Media Corporation by email at info@etherealmediacorp.com or by phone at +1(905)484-4882. You can also use the consultation form on the Contact page.",
   },
 ] as const;

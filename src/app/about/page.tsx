@@ -81,7 +81,7 @@ export default function AboutPage() {
           <article className="card">
             <h2>Where we are based</h2>
             <p>
-              {COMPANY.name} operates from Laval, Quebec, Canada, and supports
+              {COMPANY.name} operates from Oakville, Ontario, Canada, and supports
               companies seeking investor visibility in Canadian and U.S.
               markets.
             </p>
