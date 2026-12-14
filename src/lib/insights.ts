@@ -65,7 +65,7 @@ export const insightArticles: InsightArticleMeta[] = [
     metaTitle:
       "OTCQB Investor Awareness Canada — Ethereal Media Corporation",
     metaDescription:
-      "SEO guide for Canada-based OTCQB companies: investor awareness, digital campaigns, email, and IR messaging from Ethereal Media Corporation in Laval, Quebec.",
+      "SEO guide for Canada-based OTCQB companies: investor awareness, digital campaigns, email, and IR messaging from Ethereal Media Corporation in Oakville, Ontario.",
   },
   {
     slug: "facebook-instagram-investor-advertising",

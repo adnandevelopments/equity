@@ -6,7 +6,7 @@ import { insightArticles } from "@/lib/insights";
 export const metadata: Metadata = {
   title: "Insights & Articles — Ethereal Media Corporation",
   description:
-    "SEO articles and insights on OTCQB and Nasdaq investor awareness, email marketing, social campaigns, and AI search for public companies. Ethereal Media Corporation, Laval, Quebec.",
+    "SEO articles and insights on OTCQB and Nasdaq investor awareness, email marketing, social campaigns, and AI search for public companies. Ethereal Media Corporation, Oakville, Ontario.",
   openGraph: {
     title: "Insights — Ethereal Media Corporation",
     description:

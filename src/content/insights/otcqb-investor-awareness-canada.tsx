@@ -25,7 +25,7 @@ export function OtcqbCanadaArticleContent() {
         disclosed.
       </p>
       <p>
-        Ethereal Media Corporation, based in Laval, Quebec, works with OTC and Nasdaq
+        Ethereal Media Corporation, based in Oakville, Ontario, works with OTC and Nasdaq
         companies on messaging, digital campaigns, and investor communication
         support designed for compliance-conscious teams.
       </p>

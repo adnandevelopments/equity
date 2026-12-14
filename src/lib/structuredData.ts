@@ -51,9 +51,9 @@ export function getOrganizationJsonLd() {
     address: {
       "@type": "PostalAddress",
       streetAddress: COMPANY.addressLine1,
-      addressLocality: "Laval",
-      addressRegion: "Quebec",
-      postalCode: "H7W 2H7",
+      addressLocality: "Oakville",
+      addressRegion: "Ontario",
+      postalCode: "L6K 3S4",
       addressCountry: "CA",
     },
     areaServed: [
@@ -111,9 +111,9 @@ export function getProfessionalServiceJsonLd() {
     address: {
       "@type": "PostalAddress",
       streetAddress: COMPANY.addressLine1,
-      addressLocality: "Laval",
-      addressRegion: "Quebec",
-      postalCode: "H7W 2H7",
+      addressLocality: "Oakville",
+      addressRegion: "Ontario",
+      postalCode: "L6K 3S4",
       addressCountry: "CA",
     },
     areaServed: [

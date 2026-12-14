@@ -49,7 +49,7 @@ export function NasdaqSmallCapVisibilityContent() {
         cross-listing context. Campaigns can geo-target Canada and the United
         States separately, adapting proof points while keeping facts consistent
         with public filings. Ethereal Media Corporation supports this cross-border focus
-        from its base in Laval, Quebec.
+        from its base in Oakville, Ontario.
       </p>
       <h2>Measure what matters</h2>
       <p>

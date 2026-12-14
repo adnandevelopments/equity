@@ -11,11 +11,11 @@ export const COMPANY = {
   proofYearsLabel: "8+",
   proofYearsDescription:
     "Years around capital markets, investor relations, and growth campaigns",
-  phone: "+1(514)900-0022",
-  phoneHref: "tel:+15149000022",
+  phone: "+1(905)484-4882",
+  phoneHref: "tel:+19054844882",
   email: "info@etherealmediacorp.com",
   emailHref: "mailto:info@etherealmediacorp.com",
-  addressLine1: "101-4762 Samson Boulevard",
-  addressLine2: "Laval, Quebec H7W 2H7",
+  addressLine1: "467 Speers road, Unit 4#800",
+  addressLine2: "Oakville, Ontario L6K 3S4",
   addressCountry: "Canada",
 } as const;
