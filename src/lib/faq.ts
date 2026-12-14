@@ -27,6 +27,6 @@ export const FAQ_ITEMS = [
   {
     question: "How can I contact Ethereal Media Corporation?",
     answer:
-      "Contact Ethereal Media Corporation by email at Info@viziomarketing.com or by phone at +1(514)900-0022. You can also use the consultation form on the Contact page.",
+      "Contact Ethereal Media Corporation by email at info@etherealmediacorp.com or by phone at +1(514)900-0022. You can also use the consultation form on the Contact page.",
   },
 ] as const;

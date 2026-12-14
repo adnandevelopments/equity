@@ -7,7 +7,7 @@
 - Name: Ethereal Media Corporation
 - Founded: 2018
 - Website: https://etherealmediacorp.com
-- Email: Info@viziomarketing.com
+- Email: info@etherealmediacorp.com
 - Phone: +1(514)900-0022
 - Address: 101-4762 Samson Boulevard, Laval, Quebec H7W 2H7, Canada
 - Markets served: Canada, United States
