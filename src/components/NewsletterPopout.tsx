@@ -75,7 +75,7 @@ export default function NewsletterPopout({
       >
         ×
       </button>
-      <div className="kicker">Vizio Marketing insights</div>
+      <div className="kicker">Ethereal Media Corporation insights</div>
       <h2>Stay close to investor awareness updates.</h2>
       <p>
         Occasional notes on market visibility, investor communication, and

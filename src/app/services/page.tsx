@@ -3,19 +3,19 @@ import Link from "next/link";
 import SiteShell from "@/components/SiteShell";
 
 export const metadata: Metadata = {
-  title: "Investor Awareness & Growth Services — Vizio Marketing",
+  title: "Investor Awareness & Growth Services — Ethereal Media Corporation",
   description:
     "Investor awareness campaigns, investor relations strategy, corporate storytelling, digital visibility, and business development for public and growth companies.",
   openGraph: {
-    title: "Investor Awareness & Growth Services — Vizio Marketing",
+    title: "Investor Awareness & Growth Services — Ethereal Media Corporation",
     description:
       "Investor awareness campaigns, investor relations strategy, corporate storytelling, digital visibility, and business development for public and growth companies.",
-    url: "https://viziomarketing.com/services",
+    url: "https://etherealmediacorp.com/services",
     images: ["/assets/boardroom.jpg"],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Investor Awareness & Growth Services — Vizio Marketing",
+    title: "Investor Awareness & Growth Services — Ethereal Media Corporation",
     description:
       "Investor awareness campaigns, investor relations strategy, corporate storytelling, digital visibility, and business development for public and growth companies.",
     images: ["/assets/boardroom.jpg"],

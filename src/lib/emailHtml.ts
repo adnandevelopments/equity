@@ -29,7 +29,7 @@ export function emailLayout(input: {
     ? `<div style="display:none;max-height:0;overflow:hidden;opacity:0;color:transparent;">${escapeHtml(input.preheader)}</div>`
     : "";
   const footer =
-    input.footerNote ?? "Vizio Marketing · Internal notification";
+    input.footerNote ?? "Ethereal Media Corporation · Internal notification";
 
   return `<!DOCTYPE html>
 <html lang="en">
@@ -46,7 +46,7 @@ export function emailLayout(input: {
         <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:560px;">
           <tr>
             <td style="padding:0 0 28px;">
-              <p style="margin:0;font-size:12px;letter-spacing:0.14em;text-transform:uppercase;color:${MUTED};">Vizio Marketing</p>
+              <p style="margin:0;font-size:12px;letter-spacing:0.14em;text-transform:uppercase;color:${MUTED};">Ethereal Media Corporation</p>
               <h1 style="margin:10px 0 0;font-size:22px;font-weight:650;line-height:1.25;color:${INK};">${escapeHtml(input.title)}</h1>
               <div style="margin:16px 0 0;width:36px;height:2px;background:${BRAND};"></div>
             </td>
