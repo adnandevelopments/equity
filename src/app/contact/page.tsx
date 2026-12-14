@@ -10,13 +10,13 @@ export const metadata: Metadata = {
     title: `Contact ${COMPANY.name}`,
     description: `Contact ${COMPANY.name} to discuss investor relations, strategic communications, and corporate advisory needs.`,
     url: "https://etherealmediacorp.com/contact",
-    images: ["/assets/vizio-marketing-logo.png"],
+    images: ["/assets/ethereal-media-logo.png"],
   },
   twitter: {
     card: "summary_large_image",
     title: `Contact ${COMPANY.name}`,
     description: `Contact ${COMPANY.name} to discuss investor relations, strategic communications, and corporate advisory needs.`,
-    images: ["/assets/vizio-marketing-logo.png"],
+    images: ["/assets/ethereal-media-logo.png"],
   },
 };
 

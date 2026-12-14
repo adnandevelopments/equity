@@ -75,7 +75,7 @@ export default function Nav({ onNewsletterOpen }: NavProps) {
     <nav className="nav" ref={navRef}>
       <div className="wrap nav-inner">
         <Link className="brand" href="/" aria-label="Ethereal Media Corporation home">
-          <img src="/assets/vizio-marketing-logo.svg" alt="Ethereal Media Corporation logo" />
+          <img src="/assets/ethereal-media-logo.svg" alt="Ethereal Media Corporation logo" />
           <span>
             Ethereal Media
             <br />
