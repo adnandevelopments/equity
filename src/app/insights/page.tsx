@@ -4,21 +4,21 @@ import SiteShell from "@/components/SiteShell";
 import { insightArticles } from "@/lib/insights";
 
 export const metadata: Metadata = {
-  title: "Insights & Articles — Ethereal Media Corporation",
+  title: "Insights & Articles — Ethereal Media Corp",
   description:
-    "SEO articles and insights on OTCQB and Nasdaq investor awareness, email marketing, social campaigns, and AI search for public companies. Ethereal Media Corporation, Oakville, Ontario.",
+    "SEO articles and insights on OTCQB and Nasdaq investor awareness, email marketing, social campaigns, and AI search for public companies. Ethereal Media Corp, Oakville, Ontario.",
   openGraph: {
-    title: "Insights — Ethereal Media Corporation",
+    title: "Insights — Ethereal Media Corp",
     description:
-      "Investor awareness, market visibility, and growth communication insights from Ethereal Media Corporation.",
+      "Investor awareness, market visibility, and growth communication insights from Ethereal Media Corp.",
     url: "https://etherealmediacorp.com/insights/",
     images: ["/assets/market-data.webp"],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Insights — Ethereal Media Corporation",
+    title: "Insights — Ethereal Media Corp",
     description:
-      "Investor awareness, market visibility, and growth communication insights from Ethereal Media Corporation.",
+      "Investor awareness, market visibility, and growth communication insights from Ethereal Media Corp.",
     images: ["/assets/market-data.webp"],
   },
 };
@@ -41,7 +41,7 @@ export default function InsightsPage() {
           <p className="reveal delay-2">
             SEO-friendly articles on OTCQB and Nasdaq visibility, digital
             campaigns, email, and AI search — plus practical IR storytelling
-            from Ethereal Media Corporation.
+            from Ethereal Media Corp.
           </p>
           <p className="reveal delay-3" style={{ marginTop: 16 }}>
             <Link href="/use-cases">View illustrative use cases →</Link>

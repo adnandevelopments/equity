@@ -1,5 +1,5 @@
 export const COMPANY = {
-  name: "Ethereal Media Corporation",
+  name: "Ethereal Media Corp",
   siteUrl: "https://etherealmediacorp.com",
   establishedYear: 2018,
   yearsExperience: "8+",

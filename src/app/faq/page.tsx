@@ -7,21 +7,21 @@ import { JsonLdScript } from "@/components/JsonLdScript";
 import { getFaqJsonLd } from "@/lib/structuredData";
 
 export const metadata: Metadata = {
-  title: "FAQ — Who is Ethereal Media Corporation?",
+  title: "FAQ — Who is Ethereal Media Corp?",
   description:
-    "Frequently asked questions about Ethereal Media Corporation: who we are, what we do for OTC and Nasdaq companies, where we are based, and how to contact us.",
+    "Frequently asked questions about Ethereal Media Corp: who we are, what we do for OTC and Nasdaq companies, where we are based, and how to contact us.",
   openGraph: {
-    title: "FAQ — Who is Ethereal Media Corporation?",
+    title: "FAQ — Who is Ethereal Media Corp?",
     description:
-      "Frequently asked questions about Ethereal Media Corporation: who we are, what we do for OTC and Nasdaq companies, where we are based, and how to contact us.",
+      "Frequently asked questions about Ethereal Media Corp: who we are, what we do for OTC and Nasdaq companies, where we are based, and how to contact us.",
     url: "https://etherealmediacorp.com/faq",
     images: ["/assets/advisory-meeting.webp"],
   },
   twitter: {
     card: "summary_large_image",
-    title: "FAQ — Who is Ethereal Media Corporation?",
+    title: "FAQ — Who is Ethereal Media Corp?",
     description:
-      "Frequently asked questions about Ethereal Media Corporation: who we are, what we do for OTC and Nasdaq companies, where we are based, and how to contact us.",
+      "Frequently asked questions about Ethereal Media Corp: who we are, what we do for OTC and Nasdaq companies, where we are based, and how to contact us.",
     images: ["/assets/advisory-meeting.webp"],
   },
 };
@@ -33,7 +33,7 @@ export default function FaqPage() {
       <header className="page-hero">
         <div className="wrap">
           <div className="eyebrow reveal">FAQ</div>
-          <h1 className="reveal delay-1">Questions about Ethereal Media Corporation</h1>
+          <h1 className="reveal delay-1">Questions about Ethereal Media Corp</h1>
           <p className="reveal delay-2">
             Clear answers about who {COMPANY.name} is, what we do for public
             companies, and how investor awareness campaigns work.
@@ -56,7 +56,7 @@ export default function FaqPage() {
               Schedule a consultation →
             </Link>{" "}
             <Link className="btn" href="/about">
-              About Ethereal Media Corporation →
+              About Ethereal Media Corp →
             </Link>
           </p>
         </div>

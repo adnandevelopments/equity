@@ -3,11 +3,11 @@ import Link from "next/link";
 import SiteShell from "@/components/SiteShell";
 
 export const metadata: Metadata = {
-  title: "Investor Awareness & Growth Services — Ethereal Media Corporation",
+  title: "Investor Awareness & Growth Services — Ethereal Media Corp",
   description:
     "Investor awareness campaigns, investor relations strategy, corporate storytelling, digital visibility, and business development for public and growth companies.",
   openGraph: {
-    title: "Investor Awareness & Growth Services — Ethereal Media Corporation",
+    title: "Investor Awareness & Growth Services — Ethereal Media Corp",
     description:
       "Investor awareness campaigns, investor relations strategy, corporate storytelling, digital visibility, and business development for public and growth companies.",
     url: "https://etherealmediacorp.com/services",
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Investor Awareness & Growth Services — Ethereal Media Corporation",
+    title: "Investor Awareness & Growth Services — Ethereal Media Corp",
     description:
       "Investor awareness campaigns, investor relations strategy, corporate storytelling, digital visibility, and business development for public and growth companies.",
     images: ["/assets/boardroom.jpg"],

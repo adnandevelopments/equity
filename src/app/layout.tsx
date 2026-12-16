@@ -18,7 +18,7 @@ const geist = Geist({
 export const metadata: Metadata = {
   metadataBase: new URL("https://etherealmediacorp.com"),
   title:
-    "Ethereal Media Corporation — Capital Markets Expertise & AI-Powered Investor Growth",
+    "Ethereal Media Corp — Capital Markets Expertise & AI-Powered Investor Growth",
   description:
     "Capital markets expertise, AI-powered investor acquisition, investor awareness, and shareholder communications for OTCQB, OTCQX, Nasdaq, and growth-stage public companies.",
   icons: {
@@ -32,9 +32,9 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: "website",
-    siteName: "Ethereal Media Corporation",
+    siteName: "Ethereal Media Corp",
     title:
-      "Ethereal Media Corporation — Capital Markets Expertise & AI-Powered Investor Growth",
+      "Ethereal Media Corp — Capital Markets Expertise & AI-Powered Investor Growth",
     description:
       "Capital markets expertise, AI-powered investor acquisition, investor awareness, and shareholder communications for OTCQB, OTCQX, Nasdaq, and growth-stage public companies.",
     url: "https://etherealmediacorp.com/",
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title:
-      "Ethereal Media Corporation — Capital Markets Expertise & AI-Powered Investor Growth",
+      "Ethereal Media Corp — Capital Markets Expertise & AI-Powered Investor Growth",
     description:
       "Capital markets expertise, AI-powered investor acquisition, investor awareness, and shareholder communications for OTCQB, OTCQX, Nasdaq, and growth-stage public companies.",
     images: ["/assets/investor-meeting.webp"],
