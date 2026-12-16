@@ -97,9 +97,9 @@
         These outcomes can help create a stronger foundation for long-term
         market recognition.
       </p>
-      <h2>The Ethereal Media Corporation Difference</h2>
+      <h2>The Ethereal Media Corp Difference</h2>
       <p>
-        At Ethereal Media Corporation, we focus on helping growth companies bridge the gap
+        At Ethereal Media Corp, we focus on helping growth companies bridge the gap
         between execution and recognition.
       </p>
       <p>
@@ -118,7 +118,7 @@
       </p>
       <p>But first, they must know your story exists.</p>
       <p>
-        <strong>Ethereal Media Corporation Investor Awareness</strong> helps growth
+        <strong>Ethereal Media Corp Investor Awareness</strong> helps growth
         companies increase visibility, credibility, and investor engagement.
       </p>
       <p>The next great growth story starts with being discovered.</p>

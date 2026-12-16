@@ -183,7 +183,7 @@
         communicates like adults are in charge.
       </p>
       <p>
-        For Ethereal Media Corporation, that is the point of professional investor
+        For Ethereal Media Corp, that is the point of professional investor
         awareness and strategic communication. Visibility matters, but visibility
         without credibility can backfire. The goal is not louder communication.
         It is communication that makes the company easier to understand, easier

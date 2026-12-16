@@ -14,7 +14,7 @@ export default function Home() {
             <h1 className="reveal delay-1">{COMPANY.heroHeadline}</h1>
             <p className="reveal delay-2">
               Capital markets expertise. AI-powered investor growth. Ethereal Media
-              Corporation helps OTCQB, OTCQX, Nasdaq, and growth-stage public
+              Corp helps OTCQB, OTCQX, Nasdaq, and growth-stage public
               companies increase market awareness, attract investors, improve
               shareholder engagement, and access capital.
             </p>
@@ -38,7 +38,7 @@ export default function Home() {
           </div>
           <aside
             className="hero-showcase reveal delay-2"
-            aria-label="Ethereal Media Corporation investor relations visual"
+            aria-label="Ethereal Media Corp investor relations visual"
           >
             <figure className="hero-photo">
               <img
@@ -80,7 +80,7 @@ export default function Home() {
             </div>
             <p className="lead">
               Most public companies face the same challenge: the market does not
-              fully understand their story. {COMPANY.sinceYearLabel}, Ethereal Media Corporation has
+              fully understand their story. {COMPANY.sinceYearLabel}, Ethereal Media Corp has
               helped companies increase visibility, communicate their
               investment thesis, attract investors, and access capital.
             </p>
@@ -243,7 +243,7 @@ export default function Home() {
         <div className="wrap focus-grid">
           <article className="focus-card">
             <div className="kicker" style={{ color: "#85e9ff" }}>
-              Why Ethereal Media Corporation
+              Why Ethereal Media Corp
             </div>
             <h2 style={{ color: "#fff" }}>
               From untold story to market awareness.
@@ -272,7 +272,7 @@ export default function Home() {
                 marginTop: 22,
               }}
             >
-              Ethereal Media Corporation works with leadership teams to sharpen the
+              Ethereal Media Corp works with leadership teams to sharpen the
               message, build awareness, and connect company stories with
               investor and stakeholder audiences.
             </p>
@@ -343,7 +343,7 @@ export default function Home() {
                 <Link href="/insights">View all insights →</Link>
               </h3>
               <p>
-                Read Ethereal Media Corporation perspectives on visibility, investor
+                Read Ethereal Media Corp perspectives on visibility, investor
                 awareness, and market recognition.
               </p>
             </article>
@@ -357,14 +357,14 @@ export default function Home() {
             <div>
               <h2>Ready for more investors to understand your story?</h2>
               <p>
-                Ethereal Media Corporation works with companies that have something real to
+                Ethereal Media Corp works with companies that have something real to
                 say and need the right strategy, campaign, and communication to
                 get it in front of the market.
               </p>
             </div>
             <div style={{ textAlign: "right" }}>
               <Link className="btn" href="/contact">
-                Contact Ethereal Media Corporation →
+                Contact Ethereal Media Corp →
               </Link>
             </div>
           </div>

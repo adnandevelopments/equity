@@ -74,12 +74,12 @@ export default function Nav({ onNewsletterOpen }: NavProps) {
   return (
     <nav className="nav" ref={navRef}>
       <div className="wrap nav-inner">
-        <Link className="brand" href="/" aria-label="Ethereal Media Corporation home">
-          <img src="/assets/ethereal-media-logo.svg" alt="Ethereal Media Corporation logo" />
+        <Link className="brand" href="/" aria-label="Ethereal Media Corp home">
+          <img src="/assets/ethereal-media-logo.svg" alt="Ethereal Media Corp logo" />
           <span>
             Ethereal Media
             <br />
-            Corporation
+            Corp
           </span>
         </Link>
         <button

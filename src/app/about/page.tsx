@@ -7,21 +7,21 @@ import { JsonLdScript } from "@/components/JsonLdScript";
 import { getFaqJsonLd } from "@/lib/structuredData";
 
 export const metadata: Metadata = {
-  title: "About Ethereal Media Corporation Canada",
+  title: "About Ethereal Media Corp Canada",
   description:
-    "Who is Ethereal Media Corporation? A Canada-based investor awareness and capital markets marketing firm helping OTCQB, OTCQX, Nasdaq, and growth-stage public companies get discovered by investors.",
+    "Who is Ethereal Media Corp? A Canada-based investor awareness and capital markets marketing firm helping OTCQB, OTCQX, Nasdaq, and growth-stage public companies get discovered by investors.",
   openGraph: {
-    title: "About Ethereal Media Corporation Canada",
+    title: "About Ethereal Media Corp Canada",
     description:
-      "Who is Ethereal Media Corporation? A Canada-based investor awareness and capital markets marketing firm helping OTCQB, OTCQX, Nasdaq, and growth-stage public companies get discovered by investors.",
+      "Who is Ethereal Media Corp? A Canada-based investor awareness and capital markets marketing firm helping OTCQB, OTCQX, Nasdaq, and growth-stage public companies get discovered by investors.",
     url: "https://etherealmediacorp.com/about",
     images: ["/assets/advisory-meeting.webp"],
   },
   twitter: {
     card: "summary_large_image",
-    title: "About Ethereal Media Corporation Canada",
+    title: "About Ethereal Media Corp Canada",
     description:
-      "Who is Ethereal Media Corporation? A Canada-based investor awareness and capital markets marketing firm helping OTCQB, OTCQX, Nasdaq, and growth-stage public companies get discovered by investors.",
+      "Who is Ethereal Media Corp? A Canada-based investor awareness and capital markets marketing firm helping OTCQB, OTCQX, Nasdaq, and growth-stage public companies get discovered by investors.",
     images: ["/assets/advisory-meeting.webp"],
   },
 };
@@ -34,12 +34,12 @@ export default function AboutPage() {
       <JsonLdScript data={getFaqJsonLd([...faqPreview])} />
       <header className="page-hero">
         <div className="wrap">
-          <div className="eyebrow reveal">About Ethereal Media Corporation</div>
+          <div className="eyebrow reveal">About Ethereal Media Corp</div>
           <h1 className="reveal delay-1">
-            Who is Ethereal Media Corporation?
+            Who is Ethereal Media Corp?
           </h1>
           <p className="reveal delay-2">
-            Ethereal Media Corporation is a Canada-based investor awareness and capital
+            Ethereal Media Corp is a Canada-based investor awareness and capital
             markets marketing firm. {COMPANY.foundedLabel}, we help public and
             growth-stage companies communicate clearly, reach investors, and
             improve market visibility across Canada and the United States.
@@ -65,14 +65,14 @@ export default function AboutPage() {
       <section>
         <div className="wrap two-grid">
           <article className="card">
-            <h2>What Ethereal Media Corporation does</h2>
+            <h2>What Ethereal Media Corp does</h2>
             <p>
               Most public companies face the same challenge: the market does
               not fully understand their story. Even strong companies can remain
               overlooked if investors never discover them.
             </p>
             <p>
-              Ethereal Media Corporation helps OTCQB, OTCQX, Nasdaq, and growth-stage public
+              Ethereal Media Corp helps OTCQB, OTCQX, Nasdaq, and growth-stage public
               companies increase investor awareness through investor relations
               strategy, corporate storytelling, digital campaigns, AI-powered
               investor acquisition, and capital markets advisory support.
@@ -180,7 +180,7 @@ export default function AboutPage() {
             <p>
               Campaign content is based on approved public information. Clients
               approve material before publication. Compensated promotions are
-              disclosed. Ethereal Media Corporation does not guarantee share-price
+              disclosed. Ethereal Media Corp does not guarantee share-price
               appreciation, trading volume, financing success, liquidity, or
               investment results.
             </p>
@@ -193,7 +193,7 @@ export default function AboutPage() {
           <div className="section-head">
             <div>
               <div className="kicker">FAQ</div>
-              <h2>Common questions about Ethereal Media Corporation</h2>
+              <h2>Common questions about Ethereal Media Corp</h2>
             </div>
             <p className="lead">
               Plain-language answers for companies researching investor
@@ -213,7 +213,7 @@ export default function AboutPage() {
               View full FAQ →
             </Link>{" "}
             <Link className="btn primary" href="/contact">
-              Contact Ethereal Media Corporation →
+              Contact Ethereal Media Corp →
             </Link>
           </p>
         </div>
@@ -227,7 +227,7 @@ export default function AboutPage() {
               <h2>Principles for credible investor awareness.</h2>
             </div>
             <p className="lead">
-              Ethereal Media Corporation combines capital markets expertise, investor
+              Ethereal Media Corp combines capital markets expertise, investor
               relations, digital marketing, AI-powered intelligence, and global
               investor reach in one focused advisory model.
             </p>

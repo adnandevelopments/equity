@@ -9,7 +9,7 @@ export function AiSearchInvestorAwarenessContent() {
       </p>
       <p>
         Tools such as ChatGPT, Google AI Overviews, and other crawlers rely on
-        public web content. If Ethereal Media Corporation clients and peers in the OTC and
+        public web content. If Ethereal Media Corp clients and peers in the OTC and
         Nasdaq ecosystem want to be understood accurately, they need structured,
         factual pages: about the company, services, FAQ, articles, and contact
         details — not keyword stuffing.
@@ -30,7 +30,7 @@ export function AiSearchInvestorAwarenessContent() {
         (Organization, WebSite, FAQ). Avoid duplicate or contradictory copy
         across the site and third-party profiles.
       </p>
-      <h2>How Ethereal Media Corporation approaches discoverability</h2>
+      <h2>How Ethereal Media Corp approaches discoverability</h2>
       <p>
         For our own site and client programs, we emphasize transparent
         compliance language, educational articles, and reporting on campaign
@@ -40,7 +40,7 @@ export function AiSearchInvestorAwarenessContent() {
       <h2>Related resources on this site</h2>
       <ul>
         <li>
-          <a href="/faq">FAQ</a> — common questions about Ethereal Media Corporation
+          <a href="/faq">FAQ</a> — common questions about Ethereal Media Corp
         </li>
         <li>
           <a href="/insights">Insights</a> — SEO articles on IR and awareness

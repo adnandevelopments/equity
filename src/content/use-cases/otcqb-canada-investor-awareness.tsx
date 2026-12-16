@@ -16,7 +16,7 @@ export function OtcqbCanadaAwarenessContent() {
       </ul>
       <h2>Approach</h2>
       <p>
-        Ethereal Media Corporation typically begins with a messaging review: one clear
+        Ethereal Media Corp typically begins with a messaging review: one clear
         company narrative, updated investor materials, and a channel plan
         aligned to OTC investor behavior in Canada and cross-border audiences.
       </p>
@@ -40,7 +40,7 @@ export function OtcqbCanadaAwarenessContent() {
       </p>
       <p>
         <em>
-          This use case is illustrative. Ethereal Media Corporation does not provide
+          This use case is illustrative. Ethereal Media Corp does not provide
           investment advice or guarantee trading or financing results.
         </em>
       </p>

@@ -4,11 +4,11 @@ import SiteShell from "@/components/SiteShell";
 import { useCases } from "@/lib/useCases";
 
 export const metadata: Metadata = {
-  title: "Use Cases — Ethereal Media Corporation",
+  title: "Use Cases — Ethereal Media Corp",
   description:
-    "Illustrative investor awareness use cases for OTCQB, Nasdaq, and Canada–U.S. public companies. Scenarios, approaches, and services from Ethereal Media Corporation.",
+    "Illustrative investor awareness use cases for OTCQB, Nasdaq, and Canada–U.S. public companies. Scenarios, approaches, and services from Ethereal Media Corp.",
   openGraph: {
-    title: "Use Cases — Ethereal Media Corporation",
+    title: "Use Cases — Ethereal Media Corp",
     description:
       "Illustrative investor awareness use cases for OTCQB, Nasdaq, and cross-border public companies.",
     url: "https://etherealmediacorp.com/use-cases/",
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Use Cases — Ethereal Media Corporation",
+    title: "Use Cases — Ethereal Media Corp",
     description:
       "Illustrative investor awareness use cases for OTCQB, Nasdaq, and cross-border public companies.",
     images: ["/assets/market-data.webp"],

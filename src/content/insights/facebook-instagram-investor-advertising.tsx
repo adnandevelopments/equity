@@ -34,7 +34,7 @@ export function FacebookInstagramInvestorAdvertisingContent() {
       <p>
         Canada- and U.S.-listed companies often split tests by geography:
         Canadian retail interest, U.S. expansion, or sector-based targeting.
-        Ethereal Media Corporation supports campaign setup, creative iteration, and
+        Ethereal Media Corp supports campaign setup, creative iteration, and
         reporting so management can see what resonates — impressions, clicks,
         landing-page traffic, and cost per inquiry — without treating social as
         a promise of market performance.
@@ -51,11 +51,11 @@ export function FacebookInstagramInvestorAdvertisingContent() {
         Social ads perform better when paired with email follow-up, financial
         media promotion, and a cohesive corporate story. See our{" "}
         <a href="/investor-awareness">Investor Awareness</a> overview for the
-        full campaign toolkit Ethereal Media Corporation deploys for public companies.
+        full campaign toolkit Ethereal Media Corp deploys for public companies.
       </p>
       <p>
         Ready to discuss Facebook and Instagram investor advertising?{" "}
-        <a href="/contact">Schedule a consultation</a> with Ethereal Media Corporation.
+        <a href="/contact">Schedule a consultation</a> with Ethereal Media Corp.
       </p>
     </>
   );

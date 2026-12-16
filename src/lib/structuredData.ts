@@ -45,7 +45,7 @@ export function getOrganizationJsonLd() {
     image: `${COMPANY.siteUrl}/assets/ethereal-media-logo.png`,
     foundingDate: String(COMPANY.establishedYear),
     description:
-      "Ethereal Media Corporation helps OTCQB, OTCQX, Nasdaq, and growth-stage public companies increase investor awareness, attract investors, improve shareholder engagement, and access capital through capital markets expertise and AI-powered investor growth campaigns.",
+      "Ethereal Media Corp helps OTCQB, OTCQX, Nasdaq, and growth-stage public companies increase investor awareness, attract investors, improve shareholder engagement, and access capital through capital markets expertise and AI-powered investor growth campaigns.",
     email: COMPANY.email,
     telephone: COMPANY.phone,
     address: {
@@ -122,7 +122,7 @@ export function getProfessionalServiceJsonLd() {
     ],
     hasOfferCatalog: {
       "@type": "OfferCatalog",
-      name: "Ethereal Media Corporation services",
+      name: "Ethereal Media Corp services",
       itemListElement: SERVICES.map((service) => ({
         "@type": "Offer",
         itemOffered: {
